@@ -1,0 +1,14 @@
+{
+  "spec": 1,
+  "id": "dazacode.palmshift-photobooth",
+  "name": "Palmshift Photo Booth",
+  "version": "0.1.0",
+  "description": "F7 photographs every Palmshift car that has no photo yet: spawns it in front of you, takes the picture, removes it. Photos go to Palmshift's photos folder and stay on this PC.",
+  "authors": ["dazacode"],
+  "license": "GPL-3.0-or-later",
+  "kind": "plugin",
+  "framework": { "id": "scripthook-vi", "version": ">=0.4" },
+  "entry": "photobooth.asi",
+  "requires": { "piixell.palmshift": ">=1.4.0-rc.1" },
+  "builds": ["xbox-1.0.2.1"]
+}
